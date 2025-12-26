@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1.Ders Sertifikalı", "1.Ders Sertifikalı\1.Ders Sertifikalı.csproj", "{FC95068F-F80C-44FD-83D3-FAE92044A9FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2. Ders Sertifikalı", "2. Ders Sertifikalı\2. Ders Sertifikalı.csproj", "{60354C13-6E23-429B-A1D8-87B2497EFE5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC95068F-F80C-44FD-83D3-FAE92044A9FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC95068F-F80C-44FD-83D3-FAE92044A9FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC95068F-F80C-44FD-83D3-FAE92044A9FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC95068F-F80C-44FD-83D3-FAE92044A9FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60354C13-6E23-429B-A1D8-87B2497EFE5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60354C13-6E23-429B-A1D8-87B2497EFE5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60354C13-6E23-429B-A1D8-87B2497EFE5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60354C13-6E23-429B-A1D8-87B2497EFE5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14C14404-40A7-4FC2-B9BE-49835276FC42}
+	EndGlobalSection
+EndGlobal
