@@ -1,0 +1,8 @@
+C:\Users\Fethullah\source\repos\Solution1\4. Ders Sertifikalı\bin\Debug\_4.Ders_Sertifikalı.exe.config
+C:\Users\Fethullah\source\repos\Solution1\4. Ders Sertifikalı\bin\Debug\_4.Ders_Sertifikalı.exe
+C:\Users\Fethullah\source\repos\Solution1\4. Ders Sertifikalı\bin\Debug\_4.Ders_Sertifikalı.pdb
+C:\Users\Fethullah\source\repos\Solution1\4. Ders Sertifikalı\obj\Debug\4. Ders Sertifikalı.csproj.AssemblyReference.cache
+C:\Users\Fethullah\source\repos\Solution1\4. Ders Sertifikalı\obj\Debug\4. Ders Sertifikalı.csproj.CoreCompileInputs.cache
+C:\Users\Fethullah\source\repos\Solution1\4. Ders Sertifikalı\obj\Debug\_4.Ders_Sertifikalı.exe
+C:\Users\Fethullah\source\repos\Solution1\4. Ders Sertifikalı\obj\Debug\_4.Ders_Sertifikalı.pdb
+C:\Users\Fethullah\source\repos\Solution1\4. Ders Sertifikalı\obj\Debug\_4.Ders_Sertifikalı.exe.config
